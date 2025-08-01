@@ -1,0 +1,136 @@
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-image: url("images/bg.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* 📦 Planner Card */
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    margin-top: 40px;
+    width: 90%;
+    max-width: 800px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.3);
+    color: #fff;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #ffffff;
+    text-shadow: 1px 1px 3px #000000;
+}
+
+#datePicker {
+    display: block;
+    margin: 0 auto 25px auto;
+    padding: 8px 12px;
+    font-size: 1rem;
+    border-radius: 10px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+#planner {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* 🧊 Time Block with glassy style */
+.time-block {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.2);
+    border-left: 8px solid transparent;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.time-block:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.time {
+    width: 80px;
+    font-weight: bold;
+    color: #f0f0f0;
+}
+
+.task-input {
+    flex: 1;
+    min-width: 0;
+    margin: 0 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #333;
+}
+
+.time-block {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    /* Allows wrapping on smaller screens */
+}
+
+.priority-select {
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    margin-right: 10px;
+}
+
+.complete-checkbox {
+    transform: scale(1.4);
+}
+
+/* ✅ Completed style */
+.complete .task-input {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+/* 🟥 Priority Borders */
+.low {
+    border-left-color: #4caf50;
+    /* green */
+}
+
+.medium {
+    border-left-color: #ff9800;
+    /* orange */
+}
+
+.high {
+    border-left-color: #f44336;
+    /* red */
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+    .time-block {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .time {
+        margin-bottom: 5px;
+    }
+}
